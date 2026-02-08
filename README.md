@@ -1,4 +1,4 @@
-# Plantillas PSD de Documentos de Identidad de México 2025
+# Plantillas PSD de Documentos de Identidad de México 2026
 
 ¿Necesitas **plantillas PSD de documentos de identidad de México** para tus proyectos de diseño o educación? ¡Has llegado al lugar correcto! En este artículo, te ofrecemos una colección exclusiva de plantillas PSD full 2025, completamente editables y basadas en los modelos oficiales más recientes. Descarga gratis plantillas de pasaportes, INE, certificados, permisos y más.
 
